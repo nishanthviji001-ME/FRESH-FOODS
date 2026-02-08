@@ -1,0 +1,57 @@
+.search-page {
+  background-color: #faf7fc;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Purple accent text */
+.text-purple {
+  color: #7b2cbf !important;
+}
+
+/* Search Input */
+.search-input {
+  width: 60%;
+  max-width: 500px;
+  border-radius: 30px;
+  border: 2px solid #cdb4db;
+  padding: 12px 20px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  outline: none;
+  box-shadow: none;
+}
+.search-input:focus {
+  border-color: #7b2cbf;
+  box-shadow: 0 0 10px rgba(123, 44, 191, 0.2);
+}
+
+/* Purple buttons */
+.btn-purple {
+  background-color: #7b2cbf;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-purple:hover {
+  background-color: #5a189a;
+  transform: translateY(-2px);
+}
+
+/* Product cards */
+.product-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.product-card img {
+  height: 150px;
+  object-fit: cover;
+  width: 100%;
+  border-bottom: 2px solid #e2c9f5;
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(123, 44, 191, 0.15);
+}

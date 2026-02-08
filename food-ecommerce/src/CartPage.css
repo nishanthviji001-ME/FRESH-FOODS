@@ -1,0 +1,62 @@
+.cart-page {
+  background-color: #faf7fc;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* Purple theme colors */
+.text-purple {
+  color: #7b2cbf !important;
+}
+.purple-header {
+  background-color: #e9d8fd !important;
+  color: #5a189a !important;
+}
+
+/* Buttons */
+.btn-purple {
+  background-color: #7b2cbf;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-purple:hover {
+  background-color: #5a189a;
+  transform: translateY(-2px);
+}
+
+.btn-outline-purple {
+  border: 2px solid #7b2cbf;
+  color: #7b2cbf;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-outline-purple:hover {
+  background-color: #7b2cbf;
+  color: #fff;
+}
+
+/* Checkout form */
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+  border: 2px solid #e2c9f5;
+  border-radius: 8px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.checkout-form input:focus,
+.checkout-form textarea:focus,
+.checkout-form select:focus {
+  border-color: #7b2cbf;
+  box-shadow: 0 0 10px rgba(123, 44, 191, 0.15);
+}
+
+/* Table styling */
+.table th,
+.table td {
+  vertical-align: middle;
+}
+.table tr:hover {
+  background-color: #f8f5fc;
+}

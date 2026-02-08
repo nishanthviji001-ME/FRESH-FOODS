@@ -1,0 +1,117 @@
+/* Menu Page */
+.menu-page {
+  padding: 20px;
+}
+.menu-page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.menu-category {
+  margin-bottom: 40px;
+}
+.menu-category h3 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.4em;
+  color: #ff6b6b;
+}
+
+
+
+
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f1f1f;
+  color: white;
+  padding: 18px 80px; /* Wider spacing for laptop screens */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* ---------- Logo ---------- */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+  user-select: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.logo:hover {
+  color: #ff6b6b;
+}
+
+/* ---------- Nav Links ---------- */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px; /* Wide spacing for laptop layout */
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05rem;
+  letter-spacing: 0.3px;
+  transition: color 0.3s ease, transform 0.2s ease;
+  position: relative;
+}
+
+/* Hover Effect - underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: #ff6b6b;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff6b6b;
+  transform: translateY(-2px);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* ---------- Cart Count ---------- */
+.nav-links a:last-child {
+  background: #ff6b6b;
+  padding: 6px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-links a:last-child:hover {
+  background: #ff3b3b;
+  transform: scale(1.05);
+}
+
+/* ---------- Responsiveness (Optional Small Tweaks) ---------- */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 16px 40px;
+  }
+
+  .nav-links {
+    gap: 25px;
+  }
+
+  .logo {
+    font-size: 1.6rem;
+  }
+}
